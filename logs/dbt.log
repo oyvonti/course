@@ -1,0 +1,230 @@
+[0m11:03:19.232208 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000163BD057620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000163BE4C3D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000163BE4C39D0>]}
+
+
+============================== 11:03:19.236795 | db5a8268-b2ed-4aa6-88ad-faea844ded9e ==============================
+[0m11:03:19.236795 [info ] [MainThread]: Running with dbt=1.11.7
+[0m11:03:19.237424 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\oyvind\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init --skip-profile-setup airbnb', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:03:19.397315 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\oyvind\.dbt
+[0m11:03:19.404193 [debug] [MainThread]: Starter project path: C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course\.venv\Lib\site-packages\dbt\include\starter_project
+[0m11:03:19.437961 [info ] [MainThread]: 
+Your new dbt project "airbnb" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:03:19.439440 [debug] [MainThread]: Command `dbt init` succeeded at 11:03:19.439262 after 0.39 seconds
+[0m11:03:19.439860 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000163BF64C050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000163BF58D250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000163BE353130>]}
+[0m11:03:19.440254 [debug] [MainThread]: Flushing usage events
+[0m11:03:20.769048 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:14:03.354415 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000211A1AD7620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000211A2F5BD90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000211A2F5B9D0>]}
+
+
+============================== 12:14:03.360406 | 41cdf9a5-676a-4d34-a032-ec9439cffe9e ==============================
+[0m12:14:03.360406 [info ] [MainThread]: Running with dbt=1.11.7
+[0m12:14:03.361123 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\oyvind\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:14:03.361637 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m12:14:03.362641 [debug] [MainThread]: Command `dbt run` failed at 12:14:03.362524 after 0.21 seconds
+[0m12:14:03.362992 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000211A3F49CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000211A3FA0A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000211A2DE3350>]}
+[0m12:14:03.363346 [debug] [MainThread]: Flushing usage events
+[0m12:14:04.283741 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:59:48.625135 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA7E627620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA7FA97D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA7FA979D0>]}
+
+
+============================== 20:59:48.630667 | 96edde51-0f4e-4c05-966c-1761fb077917 ==============================
+[0m20:59:48.630667 [info ] [MainThread]: Running with dbt=1.11.7
+[0m20:59:48.631494 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\oyvind\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt init --skip-profile-setup airbnb', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:59:48.695485 [info ] [MainThread]: A project called airbnb already exists here.
+[0m20:59:48.696712 [debug] [MainThread]: Command `dbt init` succeeded at 20:59:48.696597 after 0.24 seconds
+[0m20:59:48.697236 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA7FAB5E00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA7FB78B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA7F921370>]}
+[0m20:59:48.697833 [debug] [MainThread]: Flushing usage events
+[0m20:59:49.963938 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:07:36.833926 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FD58D7620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FD6D57D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FD6D579D0>]}
+
+
+============================== 21:07:36.840112 | 70584935-f8f6-4845-ae9a-a0618aad03a7 ==============================
+[0m21:07:36.840112 [info ] [MainThread]: Running with dbt=1.11.7
+[0m21:07:36.841385 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\oyvind\\OneDrive\\Dokumenter(1)\\Kurs\\Udemy\\Dbt\\2026\\Utvikling\\course', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:07:36.881313 [info ] [MainThread]: dbt version: 1.11.7
+[0m21:07:36.882144 [info ] [MainThread]: python version: 3.13.5
+[0m21:07:36.882882 [info ] [MainThread]: python path: C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course\.venv\Scripts\python.exe
+[0m21:07:36.883513 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m21:07:37.423024 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:07:37.423700 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:07:37.424199 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:07:37.511517 [info ] [MainThread]: Using profiles dir at C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course
+[0m21:07:37.512156 [info ] [MainThread]: Using profiles.yml file at C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course\profiles.yml
+[0m21:07:37.512641 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course\dbt_project.yml
+[0m21:07:37.513650 [info ] [MainThread]: adapter type: snowflake
+[0m21:07:37.514049 [info ] [MainThread]: adapter version: 1.11.3
+[0m21:07:37.514566 [info ] [MainThread]: Configuration:
+[0m21:07:37.515004 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:07:37.515388 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m21:07:37.515778 [info ] [MainThread]: Required dependencies:
+[0m21:07:37.516175 [debug] [MainThread]: Executing "git --help"
+[0m21:07:37.583893 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:07:37.584611 [debug] [MainThread]: STDERR: "b''"
+[0m21:07:37.585154 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:07:37.585659 [info ] [MainThread]: Connection:
+[0m21:07:37.586187 [info ] [MainThread]:   account: empfqgc-jo51385
+[0m21:07:37.586650 [info ] [MainThread]:   user: dbt
+[0m21:07:37.587097 [info ] [MainThread]:   database: AIRBNB
+[0m21:07:37.587571 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m21:07:37.588004 [info ] [MainThread]:   role: TRANSFORM
+[0m21:07:37.588449 [info ] [MainThread]:   schema: DEV
+[0m21:07:37.588900 [info ] [MainThread]:   authenticator: None
+[0m21:07:37.589608 [info ] [MainThread]:   oauth_client_id: None
+[0m21:07:37.590167 [info ] [MainThread]:   query_tag: None
+[0m21:07:37.590681 [info ] [MainThread]:   client_session_keep_alive: False
+[0m21:07:37.591198 [info ] [MainThread]:   host: None
+[0m21:07:37.591746 [info ] [MainThread]:   port: None
+[0m21:07:37.592303 [info ] [MainThread]:   proxy_host: None
+[0m21:07:37.592765 [info ] [MainThread]:   proxy_port: None
+[0m21:07:37.593272 [info ] [MainThread]:   protocol: None
+[0m21:07:37.593861 [info ] [MainThread]:   connect_retries: 1
+[0m21:07:37.594466 [info ] [MainThread]:   connect_timeout: None
+[0m21:07:37.594966 [info ] [MainThread]:   retry_on_database_errors: False
+[0m21:07:37.595494 [info ] [MainThread]:   retry_all: False
+[0m21:07:37.596033 [info ] [MainThread]:   insecure_mode: False
+[0m21:07:37.596608 [info ] [MainThread]:   reuse_connections: True
+[0m21:07:37.597145 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m21:07:37.597674 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m21:07:37.598287 [info ] [MainThread]: Registered adapter: snowflake=1.11.3
+[0m21:07:38.572369 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m21:07:40.335278 [debug] [MainThread]: Using snowflake connection "debug"
+[0m21:07:40.335829 [debug] [MainThread]: On debug: select 1 as id
+[0m21:07:40.336257 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:07:41.993606 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.657 seconds
+[0m21:07:41.994892 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:07:41.995535 [info ] [MainThread]: [31m1 check failed:[0m
+[0m21:07:41.996101 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course\dbt_project.yml> not found
+
+[0m21:07:41.997228 [debug] [MainThread]: Command `dbt debug` failed at 21:07:41.997080 after 5.38 seconds
+[0m21:07:41.997726 [debug] [MainThread]: Connection 'debug' was left open.
+[0m21:07:41.998105 [debug] [MainThread]: On debug: Close
+[0m21:07:42.079196 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FD9389BA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FD902F9B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026FD8FFB130>]}
+[0m21:07:42.079891 [debug] [MainThread]: Flushing usage events
+[0m21:07:43.356030 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:11:20.322662 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021FD7807620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021FD8C77D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021FD8C779D0>]}
+
+
+============================== 21:11:20.326898 | 04169f5c-3e69-4d79-9a57-43f539daca85 ==============================
+[0m21:11:20.326898 [info ] [MainThread]: Running with dbt=1.11.7
+[0m21:11:20.327573 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\oyvind\\OneDrive\\Dokumenter(1)\\Kurs\\Udemy\\Dbt\\2026\\Utvikling\\course', 'use_colors': 'True', 'invocation_command': 'dbt init --skip-profile-setup airbnb', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:11:20.344210 [info ] [MainThread]: A project called airbnb already exists here.
+[0m21:11:20.345128 [debug] [MainThread]: Command `dbt init` succeeded at 21:11:20.345012 after 0.17 seconds
+[0m21:11:20.345484 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021FD9C65E00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021FD9D28B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021FD8B01370>]}
+[0m21:11:20.345866 [debug] [MainThread]: Flushing usage events
+[0m21:11:21.471945 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:13:28.859968 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFC5A67620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFC6ED7D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFC6ED79D0>]}
+
+
+============================== 21:13:28.864588 | 4985ee6e-ddc6-4e6d-8e03-4d02205ef97e ==============================
+[0m21:13:28.864588 [info ] [MainThread]: Running with dbt=1.11.7
+[0m21:13:28.865478 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\oyvind\\OneDrive\\Dokumenter(1)\\Kurs\\Udemy\\Dbt\\2026\\Utvikling\\course', 'invocation_command': 'dbt init --skip-profile-setup airbnb', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:13:28.885028 [debug] [MainThread]: Starter project path: C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course\.venv\Lib\site-packages\dbt\include\starter_project
+[0m21:13:28.928809 [info ] [MainThread]: 
+Your new dbt project "airbnb" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:13:28.930230 [debug] [MainThread]: Command `dbt init` succeeded at 21:13:28.930099 after 0.24 seconds
+[0m21:13:28.930783 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFC7EC5E00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFC7F88DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FFC6D61370>]}
+[0m21:13:28.931619 [debug] [MainThread]: Flushing usage events
+[0m21:13:30.188136 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:13:53.863281 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269AB0E7620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269AC553D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269AC5539D0>]}
+
+
+============================== 21:13:53.867310 | 1d6550c3-98c8-41ab-8c4d-80eedfaa46bd ==============================
+[0m21:13:53.867310 [info ] [MainThread]: Running with dbt=1.11.7
+[0m21:13:53.868011 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\oyvind\\OneDrive\\Dokumenter(1)\\Kurs\\Udemy\\Dbt\\2026\\Utvikling\\course', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m21:13:53.884856 [info ] [MainThread]: dbt version: 1.11.7
+[0m21:13:53.885343 [info ] [MainThread]: python version: 3.13.5
+[0m21:13:53.885722 [info ] [MainThread]: python path: C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course\.venv\Scripts\python.exe
+[0m21:13:53.886069 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m21:13:54.272564 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:13:54.273013 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:13:54.273373 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:13:54.347187 [info ] [MainThread]: Using profiles dir at C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course
+[0m21:13:54.347730 [info ] [MainThread]: Using profiles.yml file at C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course\profiles.yml
+[0m21:13:54.348155 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course\dbt_project.yml
+[0m21:13:54.348979 [info ] [MainThread]: adapter type: snowflake
+[0m21:13:54.349335 [info ] [MainThread]: adapter version: 1.11.3
+[0m21:13:54.349701 [info ] [MainThread]: Configuration:
+[0m21:13:54.350033 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:13:54.350362 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m21:13:54.350681 [info ] [MainThread]: Required dependencies:
+[0m21:13:54.351023 [debug] [MainThread]: Executing "git --help"
+[0m21:13:54.400846 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:13:54.401385 [debug] [MainThread]: STDERR: "b''"
+[0m21:13:54.401807 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:13:54.402232 [info ] [MainThread]: Connection:
+[0m21:13:54.402697 [info ] [MainThread]:   account: empfqgc-jo51385
+[0m21:13:54.403109 [info ] [MainThread]:   user: dbt
+[0m21:13:54.403445 [info ] [MainThread]:   database: AIRBNB
+[0m21:13:54.403766 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m21:13:54.404082 [info ] [MainThread]:   role: TRANSFORM
+[0m21:13:54.404398 [info ] [MainThread]:   schema: DEV
+[0m21:13:54.404716 [info ] [MainThread]:   authenticator: None
+[0m21:13:54.405068 [info ] [MainThread]:   oauth_client_id: None
+[0m21:13:54.405421 [info ] [MainThread]:   query_tag: None
+[0m21:13:54.405746 [info ] [MainThread]:   client_session_keep_alive: False
+[0m21:13:54.406063 [info ] [MainThread]:   host: None
+[0m21:13:54.406383 [info ] [MainThread]:   port: None
+[0m21:13:54.406698 [info ] [MainThread]:   proxy_host: None
+[0m21:13:54.407010 [info ] [MainThread]:   proxy_port: None
+[0m21:13:54.407427 [info ] [MainThread]:   protocol: None
+[0m21:13:54.408069 [info ] [MainThread]:   connect_retries: 1
+[0m21:13:54.408507 [info ] [MainThread]:   connect_timeout: None
+[0m21:13:54.408923 [info ] [MainThread]:   retry_on_database_errors: False
+[0m21:13:54.409354 [info ] [MainThread]:   retry_all: False
+[0m21:13:54.409794 [info ] [MainThread]:   insecure_mode: False
+[0m21:13:54.410213 [info ] [MainThread]:   reuse_connections: True
+[0m21:13:54.410544 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m21:13:54.410867 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m21:13:54.411370 [info ] [MainThread]: Registered adapter: snowflake=1.11.3
+[0m21:13:55.017719 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m21:13:55.133073 [debug] [MainThread]: Using snowflake connection "debug"
+[0m21:13:55.133550 [debug] [MainThread]: On debug: select 1 as id
+[0m21:13:55.133899 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:13:55.707597 [debug] [MainThread]: SQL status: SUCCESS 1 in 0.574 seconds
+[0m21:13:55.708520 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:13:55.709008 [info ] [MainThread]: [31m1 check failed:[0m
+[0m21:13:55.709466 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\oyvind\OneDrive\Dokumenter(1)\Kurs\Udemy\Dbt\2026\Utvikling\course\dbt_project.yml> not found
+
+[0m21:13:55.710347 [debug] [MainThread]: Command `dbt debug` failed at 21:13:55.710243 after 2.00 seconds
+[0m21:13:55.710668 [debug] [MainThread]: Connection 'debug' was left open.
+[0m21:13:55.710961 [debug] [MainThread]: On debug: Close
+[0m21:13:55.801034 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269AEB89BA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269AE8339B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269AE803130>]}
+[0m21:13:55.801529 [debug] [MainThread]: Flushing usage events
+[0m21:13:56.923390 [debug] [MainThread]: An error was encountered while trying to flush usage events
